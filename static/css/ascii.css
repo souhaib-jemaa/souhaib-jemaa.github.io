@@ -94,3 +94,13 @@ a:hover { background: var(--fg); color: var(--bg); }
 /* hover: keep text readable */
 a:hover { background: var(--fg); }
 a:hover, a:hover * { color: var(--bg) !important; }
+
+/* real borders instead of ASCII frames */
+.panel { border: 1px solid var(--accent); }
+.ptitle {
+  display: block; white-space: normal; overflow: visible;
+  padding: 4px 18px; color: var(--bright);
+  border-bottom: 1px solid var(--accent);
+  background: rgba(143, 227, 154, .08);
+}
+.pend { display: none; }
